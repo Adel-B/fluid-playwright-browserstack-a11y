@@ -1,0 +1,23 @@
+{
+  "name": "fluid-playwright-browserstack",
+  "version": "1.0.0",
+  "description": "Playwright functional tests for fluid.co.uk with BrowserStack SDK and Accessibility Testing",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:browserstack": "npx browserstack-node-sdk playwright test",
+    "test:local": "npx playwright test --project=chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "browserstack-node-sdk": "1.44.0"
+  },
+  "keywords": [
+    "playwright",
+    "browserstack",
+    "accessibility",
+    "a11y",
+    "testing"
+  ],
+  "author": "",
+  "license": "ISC"
+}

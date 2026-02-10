@@ -1,0 +1,37 @@
+userName: ${BROWSERSTACK_USERNAME}
+accessKey: ${BROWSERSTACK_ACCESS_KEY}
+
+projectName: "Fluid Website Tests"
+buildName: "Fluid Playwright Build"
+
+framework: playwright
+
+platforms:
+  - os: Windows
+    osVersion: 11
+    browserName: chrome
+    browserVersion: latest
+  - os: OS X
+    osVersion: Sequoia
+    browserName: chrome
+    browserVersion: latest
+
+parallelsPerPlatform: 1
+
+browserstackLocal: false
+
+debug: true
+networkLogs: true
+consoleLogs: info
+
+# ──────────────────────────────────────────────
+# Accessibility Testing
+# Set to true to enable BrowserStack Accessibility
+# Automated tests on every test run.
+# This is all you need — no code changes required!
+# ──────────────────────────────────────────────
+accessibility: true
+accessibilityOptions:
+  wcagVersion: "wcag21aa"
+  bestPractice: true
+  needsReview: true
